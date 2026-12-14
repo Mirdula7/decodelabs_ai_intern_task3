@@ -1,0 +1,302 @@
+[
+    {
+        "id": 1,
+        "name": "Chicken Biryani",
+        "category": "Main Course",
+        "cuisine": "Indian",
+        "ingredients": ["chicken", "rice", "onion", "spices", "yogurt"],
+        "taste": ["spicy", "savory"],
+        "type": "Non-Vegetarian",
+        "description": "Traditional spicy chicken biryani cooked with aromatic basmati rice."
+    },
+    {
+        "id": 2,
+        "name": "Mutton Biryani",
+        "category": "Main Course",
+        "cuisine": "Indian",
+        "ingredients": ["mutton", "rice", "onion", "spices", "yogurt"],
+        "taste": ["spicy", "savory"],
+        "type": "Non-Vegetarian",
+        "description": "Rich and flavorful mutton biryani prepared with traditional spices."
+    },
+    {
+        "id": 3,
+        "name": "Veg Biryani",
+        "category": "Main Course",
+        "cuisine": "Indian",
+        "ingredients": ["rice", "carrot", "beans", "peas", "spices"],
+        "taste": ["spicy", "savory"],
+        "type": "Vegetarian",
+        "description": "Aromatic vegetable biryani with fresh vegetables and Indian spices."
+    },
+    {
+        "id": 4,
+        "name": "Paneer Butter Masala",
+        "category": "Main Course",
+        "cuisine": "Indian",
+        "ingredients": ["paneer", "tomato", "butter", "cream", "spices"],
+        "taste": ["creamy", "mild", "savory"],
+        "type": "Vegetarian",
+        "description": "Soft paneer cubes cooked in a rich and creamy tomato gravy."
+    },
+    {
+        "id": 5,
+        "name": "Butter Chicken",
+        "category": "Main Course",
+        "cuisine": "Indian",
+        "ingredients": ["chicken", "butter", "tomato", "cream", "spices"],
+        "taste": ["creamy", "mild", "savory"],
+        "type": "Non-Vegetarian",
+        "description": "Tender chicken cooked in a buttery and creamy tomato sauce."
+    },
+    {
+        "id": 6,
+        "name": "Masala Dosa",
+        "category": "Breakfast",
+        "cuisine": "South Indian",
+        "ingredients": ["rice", "urad dal", "potato", "onion", "spices"],
+        "taste": ["crispy", "savory"],
+        "type": "Vegetarian",
+        "description": "Crispy dosa filled with seasoned potato masala."
+    },
+    {
+        "id": 7,
+        "name": "Idli Sambar",
+        "category": "Breakfast",
+        "cuisine": "South Indian",
+        "ingredients": ["rice", "urad dal", "lentils", "vegetables"],
+        "taste": ["mild", "savory"],
+        "type": "Vegetarian",
+        "description": "Soft steamed idlis served with traditional vegetable sambar."
+    },
+    {
+        "id": 8,
+        "name": "Chicken 65",
+        "category": "Starter",
+        "cuisine": "South Indian",
+        "ingredients": ["chicken", "chili", "ginger", "garlic", "spices"],
+        "taste": ["spicy", "crispy"],
+        "type": "Non-Vegetarian",
+        "description": "Deep-fried spicy chicken pieces with a crispy coating."
+    },
+    {
+        "id": 9,
+        "name": "Gobi Manchurian",
+        "category": "Starter",
+        "cuisine": "Indo-Chinese",
+        "ingredients": ["cauliflower", "cornflour", "garlic", "soy sauce", "chili"],
+        "taste": ["spicy", "crispy", "savory"],
+        "type": "Vegetarian",
+        "description": "Crispy cauliflower tossed in a spicy Indo-Chinese sauce."
+    },
+    {
+        "id": 10,
+        "name": "Chilli Chicken",
+        "category": "Starter",
+        "cuisine": "Indo-Chinese",
+        "ingredients": ["chicken", "capsicum", "onion", "soy sauce", "chili"],
+        "taste": ["spicy", "savory"],
+        "type": "Non-Vegetarian",
+        "description": "Chicken pieces tossed with capsicum and spicy Chinese sauces."
+    },
+    {
+        "id": 11,
+        "name": "Veg Fried Rice",
+        "category": "Main Course",
+        "cuisine": "Chinese",
+        "ingredients": ["rice", "carrot", "beans", "cabbage", "soy sauce"],
+        "taste": ["savory", "mild"],
+        "type": "Vegetarian",
+        "description": "Fried rice prepared with fresh vegetables and Chinese seasonings."
+    },
+    {
+        "id": 12,
+        "name": "Chicken Fried Rice",
+        "category": "Main Course",
+        "cuisine": "Chinese",
+        "ingredients": ["chicken", "rice", "egg", "carrot", "soy sauce"],
+        "taste": ["savory", "mild"],
+        "type": "Non-Vegetarian",
+        "description": "Chinese-style fried rice with chicken, egg and vegetables."
+    },
+    {
+        "id": 13,
+        "name": "Schezwan Noodles",
+        "category": "Main Course",
+        "cuisine": "Chinese",
+        "ingredients": ["noodles", "chili", "garlic", "cabbage", "soy sauce"],
+        "taste": ["spicy", "savory"],
+        "type": "Vegetarian",
+        "description": "Stir-fried noodles tossed in a hot and spicy Schezwan sauce."
+    },
+    {
+        "id": 14,
+        "name": "Chicken Noodles",
+        "category": "Main Course",
+        "cuisine": "Chinese",
+        "ingredients": ["noodles", "chicken", "carrot", "cabbage", "soy sauce"],
+        "taste": ["savory", "mild"],
+        "type": "Non-Vegetarian",
+        "description": "Stir-fried noodles with chicken and fresh vegetables."
+    },
+    {
+        "id": 15,
+        "name": "Margherita Pizza",
+        "category": "Main Course",
+        "cuisine": "Italian",
+        "ingredients": ["cheese", "tomato", "basil", "pizza dough"],
+        "taste": ["cheesy", "savory"],
+        "type": "Vegetarian",
+        "description": "Classic Italian pizza topped with mozzarella cheese and tomato."
+    },
+    {
+        "id": 16,
+        "name": "Chicken Pizza",
+        "category": "Main Course",
+        "cuisine": "Italian",
+        "ingredients": ["chicken", "cheese", "tomato", "capsicum", "pizza dough"],
+        "taste": ["cheesy", "savory"],
+        "type": "Non-Vegetarian",
+        "description": "Pizza topped with grilled chicken, cheese and fresh vegetables."
+    },
+    {
+        "id": 17,
+        "name": "White Sauce Pasta",
+        "category": "Main Course",
+        "cuisine": "Italian",
+        "ingredients": ["pasta", "milk", "cheese", "butter", "garlic"],
+        "taste": ["creamy", "cheesy"],
+        "type": "Vegetarian",
+        "description": "Pasta cooked in a rich and creamy white cheese sauce."
+    },
+    {
+        "id": 18,
+        "name": "Red Sauce Pasta",
+        "category": "Main Course",
+        "cuisine": "Italian",
+        "ingredients": ["pasta", "tomato", "garlic", "olive oil", "chili"],
+        "taste": ["tangy", "spicy"],
+        "type": "Vegetarian",
+        "description": "Italian pasta tossed in a tangy tomato-based sauce."
+    },
+    {
+        "id": 19,
+        "name": "Grilled Chicken",
+        "category": "Main Course",
+        "cuisine": "Continental",
+        "ingredients": ["chicken", "pepper", "garlic", "lemon", "herbs"],
+        "taste": ["savory", "mild"],
+        "type": "Non-Vegetarian",
+        "description": "Juicy grilled chicken seasoned with herbs and black pepper."
+    },
+    {
+        "id": 20,
+        "name": "Veg Burger",
+        "category": "Fast Food",
+        "cuisine": "American",
+        "ingredients": ["potato", "lettuce", "tomato", "cheese", "bun"],
+        "taste": ["savory", "crispy"],
+        "type": "Vegetarian",
+        "description": "Vegetable patty burger served with lettuce, tomato and cheese."
+    },
+    {
+        "id": 21,
+        "name": "Chicken Burger",
+        "category": "Fast Food",
+        "cuisine": "American",
+        "ingredients": ["chicken", "lettuce", "tomato", "cheese", "bun"],
+        "taste": ["savory", "crispy"],
+        "type": "Non-Vegetarian",
+        "description": "Crispy chicken burger with fresh vegetables and cheese."
+    },
+    {
+        "id": 22,
+        "name": "French Fries",
+        "category": "Snack",
+        "cuisine": "American",
+        "ingredients": ["potato", "salt", "oil"],
+        "taste": ["salty", "crispy"],
+        "type": "Vegetarian",
+        "description": "Golden and crispy deep-fried potato fries."
+    },
+    {
+        "id": 23,
+        "name": "Chocolate Brownie",
+        "category": "Dessert",
+        "cuisine": "Continental",
+        "ingredients": ["chocolate", "flour", "butter", "sugar", "cocoa"],
+        "taste": ["sweet", "chocolate"],
+        "type": "Vegetarian",
+        "description": "Rich chocolate brownie with a soft and fudgy texture."
+    },
+    {
+        "id": 24,
+        "name": "Gulab Jamun",
+        "category": "Dessert",
+        "cuisine": "Indian",
+        "ingredients": ["milk powder", "sugar", "cardamom", "flour"],
+        "taste": ["sweet"],
+        "type": "Vegetarian",
+        "description": "Soft milk-based dumplings soaked in sweet sugar syrup."
+    },
+    {
+        "id": 25,
+        "name": "Vanilla Ice Cream",
+        "category": "Dessert",
+        "cuisine": "Continental",
+        "ingredients": ["milk", "cream", "sugar", "vanilla"],
+        "taste": ["sweet", "creamy", "cold"],
+        "type": "Vegetarian",
+        "description": "Classic creamy vanilla-flavored ice cream."
+    },
+    {
+        "id": 26,
+        "name": "Chocolate Milkshake",
+        "category": "Beverage",
+        "cuisine": "Continental",
+        "ingredients": ["milk", "chocolate", "sugar", "ice cream"],
+        "taste": ["sweet", "chocolate", "cold"],
+        "type": "Vegetarian",
+        "description": "Thick and creamy chocolate milkshake."
+    },
+    {
+        "id": 27,
+        "name": "Fresh Lime Soda",
+        "category": "Beverage",
+        "cuisine": "Indian",
+        "ingredients": ["lime", "soda", "sugar", "salt"],
+        "taste": ["tangy", "refreshing"],
+        "type": "Vegetarian",
+        "description": "Refreshing lime soda available in sweet and salty variants."
+    },
+    {
+        "id": 28,
+        "name": "Mango Lassi",
+        "category": "Beverage",
+        "cuisine": "Indian",
+        "ingredients": ["mango", "yogurt", "milk", "sugar"],
+        "taste": ["sweet", "creamy", "cold"],
+        "type": "Vegetarian",
+        "description": "Traditional Indian yogurt drink blended with ripe mangoes."
+    },
+    {
+        "id": 29,
+        "name": "Veg Sandwich",
+        "category": "Snack",
+        "cuisine": "Continental",
+        "ingredients": ["bread", "cucumber", "tomato", "lettuce", "cheese"],
+        "taste": ["mild", "savory"],
+        "type": "Vegetarian",
+        "description": "Fresh vegetable sandwich with cheese and toasted bread."
+    },
+    {
+        "id": 30,
+        "name": "Chicken Shawarma",
+        "category": "Fast Food",
+        "cuisine": "Middle Eastern",
+        "ingredients": ["chicken", "pita bread", "garlic", "lettuce", "mayonnaise"],
+        "taste": ["savory", "spicy"],
+        "type": "Non-Vegetarian",
+        "description": "Middle Eastern-style chicken wrap with garlic sauce and vegetables."
+    }
+]
